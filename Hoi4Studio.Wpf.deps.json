@@ -1,0 +1,53 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Hoi4Studio.Wpf/1.0.0": {
+        "dependencies": {
+          "Hoi4Studio.Core": "1.0.0",
+          "Hoi4Studio.Plugins": "1.0.0"
+        },
+        "runtime": {
+          "Hoi4Studio.Wpf.dll": {}
+        }
+      },
+      "Hoi4Studio.Core/1.0.0": {
+        "runtime": {
+          "Hoi4Studio.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Hoi4Studio.Plugins/1.0.0": {
+        "runtime": {
+          "Hoi4Studio.Plugins.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Hoi4Studio.Wpf/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Hoi4Studio.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Hoi4Studio.Plugins/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
